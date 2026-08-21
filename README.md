@@ -8,8 +8,6 @@ Default LLM mode is **private** (yellow) — any OpenAI-compatible `/v1` host yo
 configure. `/mode` switches to local Ollama (neon red). Replies render as
 markdown in the compact bubble and the expanded activity panel.
 
-Personal hosts, model names, and API keys live in `settings/local.env`
-(gitignored). They never ship with the repo.
 
 ---
 
