@@ -1,0 +1,126 @@
+# Vega v2 local_terminal allowlist
+# First token / basename of each command segment must match a line here.
+# Lines starting with # are comments.
+
+# inspect
+ls
+cat
+head
+tail
+wc
+grep
+rg
+find
+fd
+pwd
+echo
+printf
+date
+whoami
+hostname
+uname
+env
+printenv
+which
+whereis
+file
+stat
+du
+df
+tree
+ps
+pgrep
+pidof
+
+# files
+mkdir
+rmdir
+cp
+mv
+rm
+touch
+chmod
+ln
+tee
+install
+
+# text
+sort
+uniq
+awk
+sed
+cut
+tr
+jq
+yq
+less
+more
+
+# process / jobs
+kill
+killall
+sleep
+timeout
+nohup
+setsid
+nice
+
+# git / editors / lang
+git
+gh
+python
+python3
+pip
+pip3
+uv
+node
+npm
+npx
+cargo
+go
+make
+cmake
+ninja
+
+# net
+curl
+wget
+ssh
+scp
+rsync
+ping
+ip
+ss
+
+# desktop / this machine
+xdg-open
+gio
+wmctrl
+xprop
+xdotool
+spectacle
+tesseract
+notify-send
+ollama
+systemctl
+journalctl
+docker
+podman
+nvidia-smi
+
+# archives
+tar
+unzip
+zip
+gzip
+xz
+
+# shells (compound / scripts)
+bash
+sh
+zsh
+env
+brave
+brave
+brave-browser
+firefox

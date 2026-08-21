@@ -1,0 +1,39 @@
+# Local secrets — never commit. Copy from settings/local.env.example
+# or run: python3 setup.py / make setup
+settings/local.env
+.env
+.env.*
+!.env.example
+!settings/local.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Runtime (server pid/log, Whisper/HF caches if dropped here)
+.vega.log
+.vega.pid
+*.log
+.cache/
+
+# Legacy tree on this machine (old sources + personal archives)
+app/
+
+# Editor / OS / tooling
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.cursor/
+*.swp
+*~
